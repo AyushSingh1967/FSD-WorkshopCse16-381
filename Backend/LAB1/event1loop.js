@@ -8,11 +8,11 @@ setTimeout(() => {
     console.log("first setTime out");
 }, 9000);
 setTimeout(() => {
-    console.log("second setTime out");
+    console.log("second setTimeout");
 }, 0);
 
 setImmediate(() => {
-    console.log("setImmidiate");
+    console.log("setImmediate");
 });
 
 console.log("end");
